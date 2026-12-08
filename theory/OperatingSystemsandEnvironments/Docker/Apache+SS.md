@@ -32,17 +32,6 @@ echo '<h1>Hello Docker!</h1>' > index.html
 
 <u>Находясь в папке проекта</u> `my-site`, выполните загрузку образа, создание контейнера с сервером и его запуск:
 
-для **Windows Powershell**
-```shell
-docker run -d `
-  --name my-apache-site `
-  -p 8082:80 `
-  -v ${PWD}:/usr/local/apache2/htdocs `
-  httpd:alpine
-```
-
-> Если эта команда в Powershell не работает, то удалите из кода апострофы `
-
 для **Git-Bash/Linux/WSL 2.0/Mac**
 ```shell
 docker run -d \
