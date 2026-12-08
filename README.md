@@ -17,4 +17,4 @@
 - [Docker](/theory/OperatingSystemsandEnvironments/Docker.md)
 - [Docker Labs](/theory/OperatingSystemsandEnvironments/Docker/)
 
-## Date 23.11.2026
+## Date 08.12.2026
