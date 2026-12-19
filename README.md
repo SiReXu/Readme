@@ -16,5 +16,5 @@
 - [Командная работа](https://github.com/SiReXu/Cybermfua)
 - [Docker](/theory/OperatingSystemsandEnvironments/Docker.md)
 - [Docker Labs](/theory/OperatingSystemsandEnvironments/Docker/)
-- [Dockerfile CLI Labs](/theory/OperatingSystemsandEnvironments/Dockerfile%20CLI/)
+- [Dockerfile CLI Labs](/theory/OperatingSystemsandEnvironments/DockerfileCLI/)
 ## Date 19.12.2026
