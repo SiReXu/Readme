@@ -30,5 +30,5 @@ docker build -t hello-world .
 ```shell
 docker run --rm hello-world
 ```
-![screen]
+
 ![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/hellodockerrun.png)
