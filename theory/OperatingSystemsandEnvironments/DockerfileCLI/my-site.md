@@ -51,7 +51,7 @@ docker build -t my-site .
 ```
 Флаг `-t` задает имя образа
 
-![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/mysitebuild.png)
+![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/buildmysite.png)
 
 Создание и запуск контейнера:
 ```shell
@@ -66,6 +66,6 @@ docker run -d -p 8081:80 --name my-site -v "$(pwd)":/usr/share/nginx/html my-sit
 
 [Откройте в браузере http://localhost:8081 для проверки](http://localhost:8081)
 
-![Скрин работы приложения в браузере](/content/Docker/Dockerfile/img/nginx.png)
+![Скрин работы приложения в браузере](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/mysitesite.png)
 
 Для изменения содержимого веб-страницы просто отредактируйте локальный `index.html` и обновите веб-страницу в браузере без перезапуска Docker-контейнера.
