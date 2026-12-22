@@ -112,8 +112,6 @@ docker run -it --rm rust-app
 
 > Вы должны увидеть: Hello from Rust inside Docker! 🦀
 
-![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/RustBUILD.png)
-
 ### 7 Зайти в контейнер
 
 ```shell
@@ -123,6 +121,8 @@ docker run -it --rm --entrypoint sh rust-app
 ```shell
 ./rust-app
 ```
+![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/rust.png)
+
 выйти из контейнера
 ```shell
 exit
