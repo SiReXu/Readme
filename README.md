@@ -17,4 +17,4 @@
 - [Docker](/theory/OperatingSystemsandEnvironments/Docker.md)
 - [Docker Labs](/theory/OperatingSystemsandEnvironments/Docker/)
 - [Dockerfile CLI Labs](/theory/OperatingSystemsandEnvironments/DockerfileCLI/)
-## Date 19.12.2026
+## Date 22.12.2026

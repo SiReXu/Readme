@@ -74,6 +74,10 @@ docker build -t php-app .
 docker run -d -p 8081:80 --name my-php-app php-app
 ```
 
+![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/phpbuild.png)
+
 ### 5. Проверка работы
 
 [Откройте браузер и перейдите по адресу http://localhost:8081](http://localhost:8081)
+
+![screen](/theory/OperatingSystemsandEnvironments/DockerfileCLI/imgcli/phphellodocker.png)
